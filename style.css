@@ -1,0 +1,36 @@
+.search {
+    margin-top: 10px;
+    margin-left: 5px;
+}
+.hero {
+    background: linear-gradient(120deg,#C1DEE8 ,#FBD9B9 );
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.input-row {
+    margin: 20px auto;
+    
+
+}
+.input-row input {
+    width: 300px;
+    height: 40px;
+    border-radius: 20px;
+    padding: 10px;
+    border: 1px solid white;
+}
+.input-row .btn {
+      background-color: black;
+      color: white;
+      border-radius: 20px;
+      border: 1px solid black;
+      width: 130px;
+      height: 40px;
+      margin-left: -135px;
+      margin-bottom: 5px;
+      font-size: 16px;
+      font-weight: lighter;
+}
